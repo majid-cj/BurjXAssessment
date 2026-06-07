@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "BurjX KYC",
+    "slug": "burjx-kyc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000",
+      "imageWidth": 642
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.burjx.kyc"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.burjx.kyc"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BurjX uses your photos to attach an identity document for verification.",
+          "cameraPermission": "BurjX uses the camera to capture your identity document for verification."
+        }
+      ]
+    ]
+  }
+}
